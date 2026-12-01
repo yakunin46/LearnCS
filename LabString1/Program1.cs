@@ -2,7 +2,7 @@
 
 namespace Lab7_2
 {
-    class Program
+    class Program1
     {
         /// <summary>
         /// Создает массив, содержащий строчные латинские буквы

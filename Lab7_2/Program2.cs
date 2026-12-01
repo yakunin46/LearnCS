@@ -2,7 +2,7 @@
 
 namespace Lab7_2
 {
-    class Program
+    class Program2
     {
         /// <summary>
         /// Вычисляет значение функции Y
@@ -15,7 +15,7 @@ namespace Lab7_2
         }
 
         /// <summary>
-        /// Вычисляет сумму S
+        /// Вычисляет сумму S, используя рекурсию
         /// </summary>
         /// <param name="x">переменная x</param>
         /// <returns></returns>
@@ -26,7 +26,6 @@ namespace Lab7_2
             else
                 return CalculateS(x, n - 1) + Math.Cos(2 * n * x) / n;
         }
-
 
         static void Main()
         {

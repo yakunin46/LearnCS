@@ -2,7 +2,7 @@
 
 namespace LabString2
 {
-    class Program
+    class Program2
     {
         /// <summary>
         /// Определяет целое неотрицательное число

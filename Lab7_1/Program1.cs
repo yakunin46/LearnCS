@@ -2,7 +2,7 @@
 
 namespace Lab7_1
 {
-    class Program
+    class Program1
     {
         /// <summary>
         /// Считает количество простых чисел в массиве

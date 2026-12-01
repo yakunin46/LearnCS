@@ -12,6 +12,8 @@
   <Project Path="Lab_china/Lab_china/Lab_china.csproj" Id="eb97744b-9bc4-4794-9b79-61bf337a9aa2" />
   <Project Path="lab_stack/lab_stack.csproj" Id="87f9ff91-5758-4421-96a0-889b76798e06" />
   <Project Path="Num1/Num1.csproj" />
+  <Project Path="OneList/OneList.csproj" Id="8349b0b5-9bea-4135-9d7d-e16f8bfdad68" />
   <Project Path="static_metods_separation/StaticMethodsSeparation.csproj" Id="81e63933-2bb5-4c9d-b43e-b654c4fea6ff" />
   <Project Path="static_metods_separation2/StaticMethodsSeparation2.csproj" Id="3c15afe2-a711-4e8c-8c5e-a5b288d64b19" />
+  <Project Path="TwoList/TwoList.csproj" Id="0d84b077-75c9-45cd-8e3c-5f8b91c91b79" />
 </Solution>
